@@ -18,6 +18,8 @@ export function Footer() {
           <a href="#features" className="hover:text-white">Features</a>
           <a href="#preview" className="hover:text-white">Preview</a>
           <a href="#security" className="hover:text-white">Security</a>
+          <a href="/privacy/" className="hover:text-white">Privacy Policy</a>
+          <a href="/terms/" className="hover:text-white">Terms of Service</a>
           <a
             href={APP.playStoreUrl}
             target="_blank"

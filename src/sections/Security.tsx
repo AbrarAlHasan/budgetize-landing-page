@@ -4,18 +4,18 @@ import { Reveal } from "../components/Reveal";
 const POINTS = [
   {
     icon: Lock,
-    title: "AES encryption on-device",
-    text: "Amounts, notes and payment details are encrypted with a key held in your device's secure store.",
+    title: "App lock",
+    text: "Turn on app lock to require Face ID, fingerprint or your device lock before Budgetize opens.",
   },
   {
     icon: WifiOff,
-    title: "No servers, no tracking",
-    text: "Budgetize is offline-first. Your data never has to leave your phone unless you choose to back it up.",
+    title: "Your records stay local",
+    text: "Budgetize is offline-first. Your financial records are kept on your phone unless you back up or export them.",
   },
   {
     icon: KeyRound,
-    title: "You hold the keys",
-    text: "There's no account to hack. Your encryption key lives only with you.",
+    title: "Backups in your own Drive",
+    text: "Connect Google Drive if you want backups. They go to a private app folder in your Drive, not to our servers.",
   },
 ];
 
@@ -37,8 +37,7 @@ export function Security() {
               </h2>
               <p className="mt-5 text-lg text-slate-400">
                 We built Budgetize local-first so you never trade privacy for
-                convenience. No logins, no cloud lock-in, no selling your
-                financial life to advertisers.
+                convenience. No account required, no ads, no selling your financial life to advertisers. We do collect crash, performance and installation data, explained in our <a href="/privacy/" className="text-accent-green underline underline-offset-4">Privacy Policy</a>.
               </p>
             </Reveal>
 

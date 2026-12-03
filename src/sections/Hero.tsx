@@ -96,7 +96,7 @@ export function Hero() {
             >
               Budgetize is the private, offline-first money tracker. Log
               expenses in seconds, manage every account, and watch your spending
-              come to life, all encrypted on your device.
+              come to life, with your records stored on your device.
             </motion.p>
 
             <motion.div variants={item} className="mt-8">
@@ -109,12 +109,12 @@ export function Hero() {
             >
               <span className="flex items-center gap-1.5">
                 <Lock size={15} className="text-accent-green" />
-                Bank-level encryption
+                Stored on your device
               </span>
               <span className="hidden h-4 w-px bg-white/15 sm:block" />
               <span>No account needed</span>
               <span className="hidden h-4 w-px bg-white/15 sm:block" />
-              <span>100% offline</span>
+              <span>Works offline</span>
             </motion.div>
             </TextShield>
           </motion.div>

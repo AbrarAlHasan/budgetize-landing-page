@@ -17,7 +17,7 @@ const STEPS: ShowcaseStep[] = [
     icon: CloudUpload,
     tag: "Google Drive backup",
     title: "Your data, backed up to your Drive",
-    text: "Flip one toggle and Budgetize keeps an encrypted backup in your own Google Drive, synced automatically with a timestamp of the last run.",
+    text: "Flip one toggle and Budgetize backs up to your own Google Drive daily, and shows when it last ran.",
     color: "#1A73E8",
   },
   {
@@ -30,8 +30,8 @@ const STEPS: ShowcaseStep[] = [
   {
     icon: Lock,
     tag: "Security",
-    title: "Locked down by default",
-    text: "Face ID app lock and on-device encrypted notes stay on, so your money data never leaves your control.",
+    title: "Lock it when you like",
+    text: "Turn on app lock to require Face ID, fingerprint or your device lock before your money data is shown.",
     color: "#7C3AED",
   },
 ];
@@ -47,7 +47,7 @@ export function SettingsShowcase() {
           <span className="text-gradient">privacy and control</span>
         </>
       }
-      intro="Keep scrolling, the Settings screen assembles itself, starting with the encrypted Google Drive backup that keeps your data safe and portable."
+      intro="Keep scrolling, the Settings screen assembles itself, starting with the Google Drive backup that keeps a copy of your data in your own Drive."
       steps={STEPS}
       renderScreen={(active) => <BuildableSettings activeStep={active} />}
     />

@@ -44,7 +44,7 @@ const STEPS: ShowcaseStep[] = [
     icon: CloudUpload,
     tag: "Backup reminders",
     title: "Stay backed up",
-    text: "A gentle weekly reminder keeps your encrypted Google Drive backup fresh, toggle it to match your own rhythm.",
+    text: "A gentle weekly reminder keeps your Google Drive backup fresh, toggle it to match your own rhythm.",
     color: "#1A73E8",
   },
 ];
