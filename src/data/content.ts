@@ -34,7 +34,7 @@ export interface Feature {
 export const FEATURES: Feature[] = [
   {
     icon: WifiOff,
-    title: "Works 100% Offline",
+    title: "Works Offline",
     description:
       "No account, no internet, no waiting. Your money data lives on your device and is ready the instant you open the app.",
     color: "#3B82F6",
@@ -42,9 +42,9 @@ export const FEATURES: Feature[] = [
   },
   {
     icon: ShieldCheck,
-    title: "Bank-Level Encryption",
+    title: "Stored on Your Device",
     description:
-      "Every amount, note, and payment detail is encrypted with AES on-device. Nobody sees your finances but you.",
+      "Your accounts, transactions and notes are kept on your phone, with an optional app lock to keep them from prying eyes.",
     color: "#10B981",
     tint: "rgba(16,185,129,0.12)",
   },
@@ -76,7 +76,7 @@ export const FEATURES: Feature[] = [
     icon: ScanLine,
     title: "Log Expenses in Seconds",
     description:
-      "Snap a receipt or type an amount. Adding a transaction takes a couple of taps, not a chore.",
+      "Share a supported payment screenshot or type an amount. Adding a transaction takes a couple of taps, not a chore.",
     color: "#06B6D4",
     tint: "rgba(6,182,212,0.12)",
   },
@@ -92,7 +92,7 @@ export const FEATURES: Feature[] = [
     icon: CloudUpload,
     title: "Optional Cloud Backup",
     description:
-      "Stay local-first by default, or back up securely to the cloud so you never lose a record.",
+      "Stay local-first by default, or back up to your own Google Drive.",
     color: "#14B8A6",
     tint: "rgba(20,184,166,0.12)",
   },
@@ -129,7 +129,7 @@ export const STEPS: Step[] = [
     number: "02",
     title: "Log as you spend",
     description:
-      "Capture expenses and income on the go with categories, tags, and encrypted notes.",
+      "Capture expenses and income on the go with categories, tags, and notes.",
   },
   {
     number: "03",

@@ -7,6 +7,11 @@ export default defineConfig({
   build: {
     chunkSizeWarningLimit: 1200,
     rollupOptions: {
+      input: {
+        main: "index.html",
+        privacy: "privacy/index.html",
+        terms: "terms/index.html",
+      },
       output: {
         manualChunks: {
           three: ["three", "@react-three/fiber", "@react-three/drei"],

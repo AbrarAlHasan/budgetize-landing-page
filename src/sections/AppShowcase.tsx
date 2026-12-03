@@ -52,7 +52,7 @@ const STEPS: ShowcaseStep[] = [
     icon: ListChecks,
     tag: "Recent activity",
     title: "Every transaction, organised",
-    text: "Your latest activity with categories, tags, accounts and encrypted notes, each one tappable to edit or duplicate.",
+    text: "Your latest activity with categories, tags, accounts and notes, each one tappable to edit or duplicate.",
     color: "#EF4444",
   },
 ];

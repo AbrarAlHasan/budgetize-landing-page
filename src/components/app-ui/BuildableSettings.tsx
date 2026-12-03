@@ -51,7 +51,7 @@ export function BuildableSettings({ activeStep }: Readonly<BuildableSettingsProp
                 Google Drive Backup
               </p>
               <p className="text-[11px] text-gray-500">
-                Encrypted, synced to your own Drive
+                Saved to your own Drive
               </p>
             </div>
             {/* on toggle */}
@@ -106,10 +106,10 @@ export function BuildableSettings({ activeStep }: Readonly<BuildableSettingsProp
             </div>
             <div className="min-w-0 flex-1">
               <p className="text-[14px] font-semibold text-gray-900">
-                App Lock & Encryption
+                App Lock
               </p>
               <p className="text-[11px] text-gray-500">
-                Face ID + on-device encrypted notes
+                Face ID or device lock
               </p>
             </div>
             <span className="rounded-full bg-green-100 px-2 py-0.5 text-[10px] font-semibold text-green-700">
